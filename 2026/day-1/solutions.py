@@ -1,5 +1,5 @@
 from collections import Counter
-from utils import ints, lines, run_day
+from utils import ints, run_day
 
 def part1(data: str):
     nums = ints(data)
