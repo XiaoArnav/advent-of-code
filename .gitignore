@@ -1,0 +1,12 @@
+puzzle.txt
+**/puzzle.txt
+**/example.txt
+.env
+aoc_s_2026
+.venv/
+uv.lock
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.vscode/
